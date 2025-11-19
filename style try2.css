@@ -1,0 +1,156 @@
+
+
+body{
+
+
+    height: 1200px;
+
+    background-image: linear-gradient(to bottom , #228c61 , transparent) ;
+
+
+}
+
+.bg{
+
+/*
+    height: 1000px;
+    background-image: linear-gradient(to bottom , #228c61 , transparent) ;
+
+*/
+
+    }
+
+    .images{
+        background:rgba(255, 0, 0, 0)  ;
+height: 100px;
+width: 100px;
+
+
+
+    }
+
+
+.im4{
+
+height: 200px;
+width: 200px;
+border-radius:20px 20px ;
+
+
+position: relative;
+top:  250px;
+left: 910px;
+
+}
+
+.im3{
+
+    height: 200px;
+    width: 200px;
+    border-radius: 20px 20px;
+    
+    
+    position: absolute;
+    top:  258px;
+    left: 1130px;
+    
+    }
+.im2{
+
+    height: 200px;
+    width: 200px;
+    border-radius:20px 20px;
+    
+    
+    position: absolute;
+    top:  258px;
+    left: 1343px;
+    
+    }
+
+
+
+.op{
+color: greenyellow;
+
+
+    position: absolute;
+    top: 10px;
+    left: 100px;
+
+
+    font: italic small-caps bold 70px  serif ;
+    border-radius: 100px ;
+border-left: double rgb(0, 0, 0) 10px;
+border-bottom: double black 10px;
+border-right: double black 10px;
+
+}
+
+
+
+
+.all{
+
+    position: relative;
+    top: 100px;
+
+
+
+
+}
+
+.the{
+color: silver;
+    font-family: 'Courier New', Courier, monospace;
+text-decoration:underline;
+font-style: italic;
+
+}
+
+.ul{
+    width: 400px;
+border: solid rgb(0, 255, 8);
+border-radius: 50px;
+
+font-family: system-ui,  'Segoe UI',  'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
+p{
+
+
+    font-family: 'Courier New', Courier, monospace;
+font-size: 15px;
+font-weight: 800;
+overflow: auto;
+
+}
+
+
+.hhhh{
+    position: relative;
+top: 200px;
+color: rgb(111, 111, 111);
+
+text-decoration: underline rgb(0, 162, 255) 3px;
+font-style: italic;
+
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
